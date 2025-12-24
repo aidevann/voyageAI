@@ -1,0 +1,7 @@
+{
+  "name": "Copy of VoyageAI: Smart Travel Planner",
+  "description": "A sophisticated AI-powered travel assistant that creates personalized itineraries with real-world location grounding.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
